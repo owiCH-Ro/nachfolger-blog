@@ -1,0 +1,169 @@
+---
+import BaseHead from '../components/BaseHead.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<!doctype html>
+<html lang="de">
+	<head>
+		<BaseHead
+			title="Firma verkaufen Schweiz — Kostenloses Erstgespräch | Nachfolger Schweiz"
+			description="Kostenlose 30-Minuten Erstberatung für KMU-Inhaber die verkaufen möchten. Unabhängig, diskret, 100% online. Wir helfen Ihnen den richtigen M&A-Berater zu finden."
+		/>
+		<style>
+			.page-wrapper {
+				max-width: 720px;
+				margin: 0 auto;
+				padding: 2rem 1rem;
+			}
+			h1 {
+				font-family: 'Playfair Display', Georgia, serif;
+				font-size: 2.5rem;
+				line-height: 1.15;
+				margin-bottom: 0.5rem;
+			}
+			.subline {
+				font-size: 1.1rem;
+				color: #444;
+				font-style: italic;
+				margin-bottom: 2rem;
+			}
+			.checklist {
+				list-style: none;
+				padding: 0;
+				margin: 1.5rem 0 2rem;
+			}
+			.checklist li {
+				padding: 0.5rem 0;
+				padding-left: 1.8rem;
+				position: relative;
+				font-size: 1.05rem;
+			}
+			.checklist li::before {
+				content: '✓';
+				color: #2c5f2e;
+				font-weight: bold;
+				position: absolute;
+				left: 0;
+			}
+			.form-container {
+				background: #f9f9f6;
+				border: 1px solid #ddd;
+				border-top: 4px solid #2c5f2e;
+				padding: 2rem;
+				margin-top: 2rem;
+			}
+			.form-container h2 {
+				font-family: 'Playfair Display', Georgia, serif;
+				font-size: 1.6rem;
+				margin-bottom: 1rem;
+			}
+			.tally-embed {
+				width: 100%;
+				min-height: 500px;
+				border: none;
+			}
+			.trust-note {
+				font-size: 0.85rem;
+				color: #666;
+				margin-top: 1rem;
+				text-align: center;
+			}
+			.steps {
+				margin: 2rem 0;
+			}
+			.step {
+				display: flex;
+				gap: 1rem;
+				margin-bottom: 1.5rem;
+				align-items: flex-start;
+			}
+			.step-number {
+				background: #2c5f2e;
+				color: white;
+				width: 32px;
+				height: 32px;
+				border-radius: 50%;
+				display: flex;
+				align-items: center;
+				justify-content: center;
+				font-weight: bold;
+				flex-shrink: 0;
+			}
+			.step-content strong {
+				display: block;
+				margin-bottom: 0.2rem;
+			}
+			.step-content p {
+				margin: 0;
+				color: #555;
+				font-size: 0.95rem;
+			}
+			hr { border: none; border-top: 1px solid #ccc; margin: 2rem 0; }
+		</style>
+	</head>
+	<body>
+		<Header />
+		<main>
+			<div class="page-wrapper">
+				<h1>Ihre Firma verkaufen — mit dem richtigen Berater an Ihrer Seite</h1>
+				<p class="subline">Kostenlose 30-Minuten Erstberatung. Online. Unverbindlich. Diskret.</p>
+
+				<ul class="checklist">
+					<li>Sie denken an einen Firmenverkauf in den nächsten 1–5 Jahren</li>
+					<li>Sie wollen wissen, was Ihr Unternehmen heute wert ist</li>
+					<li>Sie möchten den richtigen M&A-Berater finden — neutral evaluiert</li>
+					<li>Sie haben keine Zeit für endlose Meetings und Vor-Ort-Termine</li>
+				</ul>
+
+				<hr />
+
+				<div class="steps">
+					<h2 style="font-family: 'Playfair Display', serif; margin-bottom: 1.5rem;">So funktioniert es</h2>
+					<div class="step">
+						<div class="step-number">1</div>
+						<div class="step-content">
+							<strong>Kurzes Formular ausfüllen</strong>
+							<p>Branche, Umsatzgrösse, ungefährer Zeithorizont — 3 Minuten.</p>
+						</div>
+					</div>
+					<div class="step">
+						<div class="step-number">2</div>
+						<div class="step-content">
+							<strong>Online-Termin buchen</strong>
+							<p>30 Minuten per Zoom oder Teams. Kein Vor-Ort-Termin nötig.</p>
+						</div>
+					</div>
+					<div class="step">
+						<div class="step-number">3</div>
+						<div class="step-content">
+							<strong>Unabhängige Berater-Empfehlung erhalten</strong>
+							<p>Wir zeigen Ihnen, welche M&A-Berater wirklich zu Ihrer Situation passen.</p>
+						</div>
+					</div>
+					<div class="step">
+						<div class="step-number">4</div>
+						<div class="step-content">
+							<strong>Angebote vergleichen, Entscheid treffen</strong>
+							<p>Mehrere Berater reichen Offerten ein. Sie wählen — ohne Druck.</p>
+						</div>
+					</div>
+				</div>
+
+				<div class="form-container">
+					<h2>Jetzt Erstgespräch anfragen</h2>
+					<!-- Tally form will be embedded here once set up -->
+					<!-- Placeholder until Tally form is created -->
+					<p style="text-align:center; padding: 2rem; color: #666;">
+						📅 Erstgespräch-Formular wird in Kürze freigeschaltet.<br/><br/>
+						In der Zwischenzeit schreiben Sie uns direkt:<br/>
+						<a href="mailto:hello@nachfolger-schweiz.ch" style="color: #2c5f2e; font-weight: bold;">hello@nachfolger-schweiz.ch</a>
+					</p>
+					<p class="trust-note">🔒 Ihre Angaben werden vertraulich behandelt. Kein Spam. Kein Weiterverkauf von Daten.</p>
+				</div>
+			</div>
+		</main>
+		<Footer />
+	</body>
+</html>
